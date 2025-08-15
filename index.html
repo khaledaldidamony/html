@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Data Form</title>
+</head>
+<body style="background-color: blue;"></body>
+<form>
+
+
+  <fieldset>
+    <legend style="background-color: brown;"><b>Personal Data</b></legend>
+
+    <fieldset style="background-color:whitesmoke;">
+      <legend style="background-color: blueviolet;">Your Name</legend>
+      <br>
+      <label for="fname">First name:</label>
+      <input type="text" id="fname" name="fname" placeholder="ex ali"><br><br>
+
+      <label for="sname">Second name:</label>
+      <input type="text" id="sname" name="sname" placeholder="ex khaled">
+    </fieldset>
+
+    <br><br>
+   
+    <table>
+      <tr>
+        <td><label for="phone">Your phone :</label></td>
+        <td><input type="text" id="phone" name="phone"></td>
+      </tr>
+      <tr>
+        <td><label for="email">Email :</label></td>
+        <td><input type="email" id="email" name="email"></td>
+      </tr>
+      <tr>
+        <td><label for="password">Password :</label></td>
+        <td><input type="password" id="password" name="password"></td>
+      </tr>
+      <tr>
+        <td><label for="repassword">Re-password :</label></td>
+        <td><input type="password" id="repassword" name="repassword"></td>
+      </tr>
+    </table>
+
+    <br>
+
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+
+    <br><br>
+
+    <input type="checkbox" id="student" name="status" value="student">
+    <label for="student">Student</label>
+
+    <input type="checkbox" id="graduated" name="status" value="graduated">
+    <label for="graduated">Graduated</label>
+
+    <br><br>
+
+  
+    <select name="university" id="university">
+      <option value="auc">AUC</option>
+      <option value="fci">FCI</option>
+      <option value="eng">Engineering</option>
+    </select>
+<br> 
+    <!-- زر إرسال باستخدام صورة -->
+
+    
+       <!-- استخدام صورة كزر إرسال -->
+    <input type="image" src="https://t4.ftcdn.net/jpg/04/54/10/55/360_F_454105582_Mx2cqJOZrtkIMItgNkSlAQAvn1mjMSTe.jpg" alt="Submit" width="100" height="30">
+  </fieldset>
+</form>
+</body>
+</html>
